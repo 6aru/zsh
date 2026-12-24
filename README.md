@@ -2,9 +2,7 @@
 
 # zsh
 
-**Minimal. Fast. Fuzzy.**
-
-Powerlevel10k · zinit · fzf · zoxide · eza
+**Minimal · Fast · Fuzzy · Powerlevel10k · zinit · fzf · zoxide · eza**
 
 </div>
 
@@ -28,25 +26,25 @@ Use a [Nerd Font](https://www.nerdfonts.com/), then log out and back in.
 
 ### Keys
 
-| | |
-|:--|:--|
-| `Tab` | fuzzy completion |
-| `→` | accept suggestion |
-| `Ctrl` `T` | find files |
-| `Ctrl` `R` | search history |
-| `Alt` `C` | jump to folder |
-| `Esc` `Esc` | add `sudo` |
+```text
+Tab        fuzzy completion
+→          accept suggestion
+Ctrl T     find files
+Ctrl R     search history
+Alt C      jump to folder
+Esc Esc    add sudo
+```
 
 ### Commands
 
-| | |
-|:--|:--|
-| `cd` · `cdi` | smart jump · pick a folder |
-| `ls` `ll` `la` `lt` | list · tree |
-| `cat` | view a file |
-| `extract` | unpack archives (`.rar` needs `unrar`) |
-| `fbr` · `flog` · `fadd` | switch · browse · stage |
-| `update` | upgrade packages |
+```text
+cd  cdi            smart jump, pick a folder
+ls  ll  la  lt     list, tree
+cat                view a file
+extract            unpack archives (.rar needs unrar)
+fbr  flog  fadd    git: switch, browse, stage
+update             upgrade packages
+```
 
 ---
 
