@@ -1,8 +1,10 @@
 <div align="center">
 
-# zsh
+![Zsh](https://img.shields.io/badge/ZSH-Stable-black?style=for-the-badge&labelColor=000000&color=ffffff)  
 
 **Minimal · Fast · Fuzzy · Powerlevel10k · zinit · fzf · zoxide · eza**
+
+![GitHub stars](https://img.shields.io/github/stars/6aru/zsh-starter?style=for-the-badge&labelColor=000000&color=ffffff)
 
 </div>
 
