@@ -1,10 +1,9 @@
 <div align="center">
 
 ![ZSH Stack](https://img.shields.io/badge/Minimal%20%C2%B7%20Fast%20%C2%B7%20Fuzzy%20%C2%B7%20Powerlevel10k%20%C2%B7%20zinit%20%C2%B7%20fzf%20%C2%B7%20zoxide%20%C2%B7%20eza-000000?style=for-the-badge&labelColor=000000&color=ffffff)
-![Preview](https://github.com/user-attachments/assets/bdb3da8e-839a-44a9-b167-8160fa104460)
-
 ![GitHub stars](https://img.shields.io/github/stars/6aru/zsh-starter?style=for-the-badge&labelColor=000000&color=ffffff)
 ![Zsh](https://img.shields.io/badge/ZSH-Stable-black?style=for-the-badge&labelColor=000000&color=ffffff)  
+![Preview](https://github.com/user-attachments/assets/bdb3da8e-839a-44a9-b167-8160fa104460)
 
 </div>
 
