@@ -3,6 +3,7 @@
 ![Preview](https://github.com/user-attachments/assets/bdb3da8e-839a-44a9-b167-8160fa104460)
 ![Zsh](https://img.shields.io/badge/ZSH-Stable-black?style=for-the-badge&labelColor=000000&color=ffffff)  
 ![GitHub stars](https://img.shields.io/github/stars/6aru/zsh?style=for-the-badge&labelColor=000000&color=ffffff)
+
 **Minimal · Fast · Fuzzy · Powerlevel10k · zinit · fzf · zoxide · eza**
 
 
